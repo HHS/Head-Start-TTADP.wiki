@@ -1,3 +1,5 @@
+(Draft based on 18F work. To be reviewed with Product Owner.)
+
 # What is TTA?
 The 2020 federal Head Start appropriation was $10.6 billion. At least 2.5% of the annual appropriation is reserved for
 Training and Technical Assistance (TTA). TTA services are available to grantees who have encountered difficulties implementing the programs for which they received the grants. There are some 1600 grantees spread across 20,000 centers around the country. OHS regional leadership approves a TTA activity and then specialists (often external vendors) deliver the services. 
