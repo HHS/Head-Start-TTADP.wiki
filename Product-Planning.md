@@ -13,4 +13,11 @@ The TTA Data Platform will provide a single source of truth for TTA activity, on
 # The Fundamental Hypothesis
 Improved collection and aggregation of data will support continuous improvement through more data-informed TTA decision making.
 
+# MVP Hypothesis
+Implementing the Activity Reports as the first feature available in production will jump start user adoption better than any other feature might.
+
+# MVP Outcomes and Metrics
+1. Outcome: TTA specialists use the new Activity Reports widely and effectively. Metric: qualitative survey of TTA specialists? Percent of specialists using the new report? Qualitative survey of regional leadership about reading the new reports? 
+2. Outcome: ECLKC categories and terminology make the reports clearer and easier to complete for the specialists. Metric: qualitative survey of TTA specialists? 
+
 
