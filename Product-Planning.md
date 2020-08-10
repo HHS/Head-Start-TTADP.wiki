@@ -22,4 +22,9 @@ Implementing the Activity Reports as the first feature available in production w
 3. Outcome: The ARs will make the work of the specialists more broadly visible. Maybe this is part of how we demonstrate the effectiveness achieved by outcome 1. Connections between reports enable greater visibility into the work accomplished for each grantee. Can we set up usage analytics? Consider focusing on who retrieves the information after the fact. Show how the system enables rolling up of specific information into a more holistic view of a grantee.
 4. Outcome: Program specialists can easily identify grantees who have issues that need higher-level attention. Metric? (Feature we should consider: some user-selectable input for marking a report for special attention by Program specialists.) We would need to do more user research to confirm that this would be helpful without being harmful to the grantee-specialist relationship. 
 
+Two audience targets:
+- specialists want the ARs to be more meaningful to the work they do
+- Sharon wants the platform to advance transparency of what's being accomplished
+Metric: can we capture when the ARs are opened/reviewed when they aren't obliged to open/complete them? This number may be evidence that the specialists find the ARs more meaningful.
+
 
