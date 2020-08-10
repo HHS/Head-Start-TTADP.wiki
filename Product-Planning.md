@@ -17,7 +17,8 @@ Improved collection and aggregation of data will support continuous improvement 
 Implementing the Activity Reports as the first feature available in production will jump start user adoption better than any other feature might.
 
 # MVP Outcomes and Metrics
-1. Outcome: TTA specialists use the new Activity Reports widely and effectively. Metric: qualitative survey of TTA specialists? Percent of specialists using the new report? Qualitative survey of regional leadership about reading the new reports? 
+1. Outcome: TTA specialists use the new Activity Reports widely and effectively. Metric: qualitative survey of TTA specialists? Percent of specialists using the new report? Qualitative survey of regional leadership about reading the new reports? Can we see how the reports get used after the fact? Do the specialists feel the ARs give them what they need? Does it reduce the time they need to meet reporting requirements? Do Program Specialists find the reports easier to consume? To ask: do specialists track their outside-session time and could they use it to tell us how long they take to complete reports now? If we can get such a baseline, we can also track the relative time spent on reports vs sessions.
 2. Outcome: ECLKC categories and terminology make the reports clearer and easier to complete for the specialists. Metric: qualitative survey of TTA specialists? 
+3. Outcome: The ARs will make the work of the specialists more broadly visible. Maybe this is part of how we demonstrate the effectiveness achieved by outcome 1. Connections between reports enable greater visibility into the work accomplished for each grantee. Can we set up usage analytics? Consider focusing on who retrieves the information after the fact. Show how the system enables rolling up of specific information into a more holistic view of a grantee.
 
 
