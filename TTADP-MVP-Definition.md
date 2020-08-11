@@ -1,6 +1,11 @@
 # ATO
-
+* unknown
 # Log In
+* front end/ UI
+* OAuth integration
+* backend middleware to authorize
+* freebies: forgot username/password, create new user
+
 
 # Home Page
 
