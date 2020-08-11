@@ -5,9 +5,9 @@
 * OAuth integration
 * backend middleware to authorize
 * handle timeout due to inactivity 
-* some acknowledgement of successful or failed login
+* some acknowledgement of successful 
 * user expressly logs out
-* freebies: forgot username/password, create new user, login fields, inactive/frozen accounts
+* freebies: forgot username/password, create new user, login fields, inactive/frozen accounts, failed login (failures stay on HSES page)
 
 
 # Home Page
