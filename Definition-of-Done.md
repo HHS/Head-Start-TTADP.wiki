@@ -15,7 +15,7 @@ Documentation
 The documentation burden for a given user story will depend on what has been implemented.
 
 * [Architectural Decision Records](https://adr.github.io/) are written for major infrastructure decisions.
-* Boundary and Data Flow Diagrams should be updated when a change invalidates the current version.
-* Public API methods should be documented when added or changed.
+* Boundary and Data Flow Diagrams are updated when a change invalidates the current version.
+* Public API methods are documented when added or changed.
 * OSCAL templates are completed when security controls are implemented or modified.
 
