@@ -1,10 +1,10 @@
 # ATO
 * unknown
 # Log In
-* front end/ UI
+* front end/ UI: basic welcome page with messaging and button to link over to HSES login
 * OAuth integration
 * backend middleware to authorize
-* freebies: forgot username/password, create new user
+* freebies: forgot username/password, create new user, login fields
 
 
 # Home Page
