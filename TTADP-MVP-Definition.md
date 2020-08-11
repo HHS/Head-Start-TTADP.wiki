@@ -1,10 +1,12 @@
 # ATO
 * unknown
-# Log In
+# Log In/Log Out
 * front end/ UI: basic welcome page with messaging and button to link over to HSES login
 * OAuth integration
 * backend middleware to authorize
-* freebies: forgot username/password, create new user, login fields
+* handle timeout due to inactivity 
+* user expressly logs out
+* freebies: forgot username/password, create new user, login fields, inactive/frozen accounts
 
 
 # Home Page
