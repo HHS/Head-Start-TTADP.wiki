@@ -1,0 +1,26 @@
+# ATO
+
+# Log In
+
+# Home Page
+
+# Activity Report
+* Title: filter based on login? (How to identify region?)
+* Field: Grantee(s) - filter based on region
+* Field: Start Date
+* Field: End Date
+* Field: Duration of activity
+* Field: Mode of delivery
+* Field: T or TA
+* Dropdowns: Reason, Content Covered, Topics Covered, Participants, Child Populations, Objectives for this Activity
+* Field: Resources Shared (free text?)
+* Field with Functionality: attach files
+* Comments/text boxes: Follow up tasks and Additional Notes 
+* Functionality: Field validations
+* Functionality: Submit
+
+
+
+# User Research
+* Dropdown option labels for Activity Reports (align with ECLKC) 
+
