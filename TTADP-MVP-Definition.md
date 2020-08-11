@@ -5,12 +5,13 @@
 * OAuth integration
 * backend middleware to authorize
 * handle timeout due to inactivity 
-* some acknowledgement of successful 
+* some acknowledgement of successful login (page that reads "this is the home page")
 * user expressly logs out
 * freebies: forgot username/password, create new user, login fields, inactive/frozen accounts, failed login (failures stay on HSES page)
 
 
 # Home Page
+* display reports based on user permissions
 
 # Activity Report
 * Title: filter based on login? (How to identify region?)
