@@ -1,21 +1,24 @@
 To be considered done, stories must meet the following checklist:
 
-* The business and/or user value of a story has been met
-* CI pipeline green
-* Code is meaningfully tested
-* No linting errors or warnings
-* UI meets WCAG 2.1 - Levels A and AA
-* Code has deployed to a staging environment
-* Code is documented
-* Security scans have passed
+```
+- [ ] The business and/or user value of a story has been met
+- [ ] CI pipeline green
+- [ ] Code is meaningfully tested
+- [ ] No linting errors or warnings
+- [ ] UI meets WCAG 2.1 - Levels A and AA
+- [ ] Code has deployed to a staging environment
+- [ ] Code is documented
+- [ ] Security scans have passed
+```
 
 Documentation
 -------------
 
 The documentation burden for a given user story will depend on what has been implemented.
 
-* [Architectural Decision Records](https://adr.github.io/) are written for major infrastructure decisions.
-* Boundary and Data Flow Diagrams are updated when a change invalidates the current version.
-* Public API methods are documented when added or changed.
-* OSCAL templates are completed when security controls are implemented or modified.
-
+```
+- [ ] [Architectural Decision Records](https://adr.github.io/) are written for major infrastructure decisions.
+- [ ] Boundary and Data Flow Diagrams are updated when a change invalidates the current version.
+- [ ] Public API methods are documented when added or changed.
+- [ ] OSCAL templates are completed when security controls are implemented or modified.
+```
