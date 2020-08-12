@@ -1,6 +1,6 @@
 To be considered done, stories must meet the following checklist:
 
-* The business value of a user story has been met
+* The business and/or user value of a story has been met
 * CI pipeline green
 * Code is meaningfully tested
 * No linting errors or warnings
