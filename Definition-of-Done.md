@@ -17,7 +17,7 @@ Documentation
 The documentation burden for a given user story will depend on what has been implemented.
 
 ```
-- [ ] [Architectural Decision Records](https://adr.github.io/) are written for major infrastructure decisions.
+- [ ] [Architectural Decision Records](https://adr.github.io/) are written for major infrastructure decisions with [the Nygard template](https://github.com/joelparkerhenderson/architecture_decision_record/blob/master/adr_template_by_michael_nygard.md).
 - [ ] Boundary and Data Flow Diagrams are updated when a change invalidates the current version.
 - [ ] Public API methods are documented when added or changed.
 - [ ] OSCAL templates are completed when security controls are implemented or modified.
