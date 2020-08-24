@@ -17,14 +17,12 @@ Improved collection and aggregation of data will support continuous improvement 
 Implementing the Activity Reports as the first feature available in production will jump start user adoption better than any other feature might.
 
 # MVP Outcomes and Metrics
-1. Outcome: TTA specialists use the new Activity Reports widely and effectively. Metric: qualitative survey of TTA specialists? Percent of specialists using the new report? Qualitative survey of regional leadership about reading the new reports? Can we see how the reports get used after the fact? Do the specialists feel the ARs give them what they need? Does it reduce the time they need to meet reporting requirements? Do Program Specialists find the reports easier to consume? To ask: do specialists track their outside-session time and could they use it to tell us how long they take to complete reports now? If we can get such a baseline, we can also track the relative time spent on reports vs sessions.
-2. Outcome: ECLKC categories and terminology make the reports clearer and easier to complete for the specialists. Metric: qualitative survey of TTA specialists? 
-3. Outcome: The ARs will make the work of the specialists more broadly visible. Maybe this is part of how we demonstrate the effectiveness achieved by outcome 1. Connections between reports enable greater visibility into the work accomplished for each grantee. Can we set up usage analytics? Consider focusing on who retrieves the information after the fact. Show how the system enables rolling up of specific information into a more holistic view of a grantee.
-4. Outcome: Program specialists can easily identify grantees who have issues that need higher-level attention. Metric? (Feature we should consider: some user-selectable input for marking a report for special attention by Program specialists.) We would need to do more user research to confirm that this would be helpful without being harmful to the grantee-specialist relationship. 
 
-Two audience targets:
-- specialists want the ARs to be more meaningful to the work they do
-- Sharon wants the platform to advance transparency of what's being accomplished
-Metric: can we capture when the ARs are opened/reviewed when they aren't obliged to open/complete them? This number may be evidence that the specialists find the ARs more meaningful.
+| MVP Outcome | MVP Metric | Comments |
+| :--- | :--- | :--- |
+| TTA Specialists spend less time reporting on activities | Relative time spent on reporting, based on timesheets, is reduced by 25% | Reporting on activities includes not only completing the activity report but also summarizing/sharing it after the fact with people who can't easily find or access the report. |
+| TTA Specialists, their managers, and Central Office users use the system to understand which topics that were discussed at activities for a given time period and across regions | Users can compile a list of topics based on time period and region in less than 10 minutes using the system. | How else might we measure this? |
+| Program Specialists and Central Office can track usage of National Center resources | Users can compile a list of resources used for activities, based on time period and region, in less than 10 minutes using the system. |
+| Program Specialists can use the system to identify Grantees who need higher-level attention | Users can see a dashboard view of a Grantee's use of TTA services over time and thus spot when that usage is excessive or the same topics are being discussed repeatedly. | We will want to consider other possible trends our data can show.
 
 
