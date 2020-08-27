@@ -5,9 +5,8 @@ The TTA Data Platform (TTADP, working title) will provide real-time, accessible 
 
 # Impact
 
-The TTA Data Platform will be a new, secure, web-based data reporting system to help staff at all levels make data-informed decisions that continuously improve Head Start services. This will allow ACF/OHS to support grantees in better serving children and families in Head Start programs.
-
-The project vision is: “To better serve children and families in Head Start programs, the TTADP will help staff at all levels make data-informed decisions and continuously improve Head Start services.”
+The TTA Data Platform will be a new, secure, web-based data reporting system meeting this product vision: 
+“To better serve children and families in Head Start programs, the TTADP will help staff at all levels make data-informed decisions and continuously improve Head Start services.”
 
 # Assumptions
 
