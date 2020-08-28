@@ -20,8 +20,8 @@ Our basic rules for deciding MVP scope:
     * if they are wanted, we've negotiated with stakeholders to release them at a later time (if, for instance, the level of effort necessitates more time for research and development)
 
 | Feature | Description | In SmartSheet? | Comments |
-
-| Authentication | Integrate with existing HSES authentication methods and rely on them to handle new user creation and forgot username/password flows. | Question: do we get session timeouts for inactivity for free? I think Ryan said yes.|
+| :--- | :--- | :--- | :--- |
+| Authentication | Integrate with existing HSES authentication methods and rely on them to handle new user creation and forgot username/password flows. | Yes | Question: do we get session timeouts for inactivity for free? I think Ryan said yes.|
 |Authorization | We will introduce minimal user permissions for the MVP, limiting it to recognizing the user's role so as to be able to display an appropriate default view. |
 
 
