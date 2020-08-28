@@ -23,7 +23,7 @@ The product vision is to build a solution that will greatly improve transparency
 
 # Assumptions
 
-* The research we have done to date that inform the MVP, will allow the vendor to meet the constraints mentioned below.
+* The research we have done to date will inform the MVP and allow the vendor to meet the constraints mentioned below.
 * Every user story has a [Definition of Ready](https://github.com/HHS/Head-Start-TTADP/wiki/Definition-of-Ready) that ensures everyone is clear on what it means for the story to be finished and acceptable to the government.
 * Every user story has a [Definition of Done](https://github.com/HHS/Head-Start-TTADP/wiki/Definition-of-Done) that serves as an additional quality checklist to ensure that delivered code is high quality, secure, and compliant.
 * User research with real end users results in both better usability (when testing features already built) and is a powerful source of new user stories that reflect real user needs to be added to the product backlog.
