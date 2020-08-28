@@ -10,7 +10,12 @@ The TTA Data Platform will be a new, secure, web-based data reporting system mee
 
 # Assumptions
 
-The research we have done to date that inform the MVP, will allow Othe vendor to meet the constraints mentioned below. 
+* The research we have done to date that inform the MVP, will allow the vendor to meet the constraints mentioned below.
+* Every user story has a [Definition of Ready](https://github.com/HHS/Head-Start-TTADP/wiki/Definition-of-Ready) that ensures everyone is clear on what it means for the story to be finished and acceptable to the government.
+* Every user story has a [Definition of Done](https://github.com/HHS/Head-Start-TTADP/wiki/Definition-of-Done) that serves as an additional quality checklist to ensure that delivered code is high quality, secure, and compliant.
+* User research with real end users results in both better usability (when testing features already built) and is a powerful source of new user stories that reflect real user needs to be added to the product backlog.
+* Close collaboration with the ISSO and wider IPT through participation in sprint ceremonies will ensure that security controls are accurately and completely implemented from the beginning alongside our user-facing features.
+* An empowered Government Product Owner can select the highest value work to be completed by the team at the beginning of each Sprint, to ensure we're always working on the most important things.
 
 # Constraints
 
