@@ -1,5 +1,11 @@
 # Need
-TTA activities are planned and delivered at the federal, regional and local grantee levels. However, there is no centralized data system for TTA leaders in Central Office and the 12 Regions, their contractors, and grantees to share information about myriad TTA needs, services received, or progress indicators. Various streams of TTA data are housed in: 1) the Head Start Enterprise System, which is not designed for robust TTA functions; 2) a very limited legacy system that does not meet government IT security standards; 3) stand-alone systems managed by regional contractors; and 4) non-standardized documents held by individuals at various levels of the system.
+
+TTA activities are planned and delivered at the federal, regional and local grantee levels. However, there is no centralized data system for TTA leaders in Central Office and the 12 Regions, their contractors, and grantees to share information about myriad TTA needs, services received, or progress indicators. Various streams of TTA data are housed in:
+
+* the Head Start Enterprise System, which is not designed for robust TTA functions;
+* a very limited legacy system that does not meet government IT security standards;
+* stand-alone systems managed by regional contractors;
+* non-standardized documents held by individuals at various levels of the system.
 
 The TTA Data Platform (TTADP, working title) will provide real-time, accessible information on TTA needs, activities and progress indicators. By aggregating information around key data questions – designed with robust stakeholder input – and by leveraging existing systems, the TTADP will greatly improve transparency and oversight so leaders can ensure that TTA is responsive to grantee needs, meets expectations for continuous quality improvement, and produces strong child, family and program outcomes.
 
