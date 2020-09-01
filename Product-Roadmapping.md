@@ -19,10 +19,13 @@ Our basic rules for deciding MVP scope:
     * we've validated that they're not wanted or not wanted in their current form or
     * if they are wanted, we've negotiated with stakeholders to release them at a later time (if, for instance, the level of effort necessitates more time for research and development)
 
-| Feature | Description | In SmartSheet? | Comments |
+| Epic | Description | In SmartSheet? | Comments |
 | :--- | :--- | :--- | :--- |
 | Authentication | Integrate with existing HSES authentication methods and rely on them to handle new user creation and forgot username/password flows. | Yes | Question: do we get session timeouts for inactivity for free? I think Ryan said yes.|
-|Authorization | We will introduce minimal user permissions for the MVP, limiting it to recognizing the user's role so as to be able to display an appropriate default view. |
+|Authorization | We will introduce minimal user permissions for the MVP, limiting it to recognizing the user's role so as to be able to display an appropriate default view. We will need a admin UI for managing the permissions: it will be simple and can be ugly; we will build it for Ryan's exclusive use for now and worry about an admin UX later.| Yes | Note that Ad Hoc team can't be the admins, because we don't have access to prod. Ryan does. | 
+|HSES Data Integration| We will pull Grantee names and Grant ID numbers from HSES for selection in Activity Reports. We have 3 options for getting the data: direct integration with HSES (could be tricky); pull through the ECKLC API (great if it works); or, worst case scenario, use spreadsheets already set up for SmartSheet and punt direct integration to a future release | Yes | |
+|Topic Standardization | We will provide a list of topics for activity reports that aligns with the categories on the ECKLC website. There are a lot of them, so we will filter the list to display only those relevant to a user's role, while allowing them to click a "more" option to get the full list. | In SmartSheet, but not aligned with ECKLC. | This work creates an issue for the work to import data from the SmartSheet. |
+| Import Data from SmartSheet | The SmartSheet that goes live on Sept 2, 2020 will gather valuable data tied to the latest group of TTA specialists starting up on Sept 1, 2020; so we will preserve this data by getting it into our database. | Yes | Issue: work to standardize topics and goals in the MVP will mean the topic and goal data in SmartSheets doesn't fit with the new terms. We will have to flag the pre-MVP data somehow so that it can live in our database and so that the UI isn't confusing. |
 
 
 
