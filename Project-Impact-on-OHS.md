@@ -17,7 +17,7 @@ _This lack of control and standardization weakens the ability of OHS to ensure c
 
 # The Proposed Solution and Product Vision
 
-The TTA Data Platform (the project name, to be replaced by a product name voted on by the TTA users and stakeholders) will be a new, secure, web-based system for capturing and reporting TTA data. The solution will provide real-time, accessible information on TTA needs, activities and progress indicators. It will aggregate the critical data that informs TTA activities. It will leverage existing systems' capabilities so that it is not itself another silo. It will be designed with regular and ongoing stakeholder input to ensure that what we build has value to the users and stakeholders. 
+The TTA Smart Hub will be a new, secure, web-based system for capturing and reporting TTA data. The solution will provide real-time, accessible information on TTA needs, activities and progress indicators. It will aggregate the critical data that informs TTA activities. It will leverage existing systems' capabilities so that it is not itself another silo. It will be designed with regular and ongoing stakeholder input to ensure that what we build has value to the users and stakeholders. 
 
 The product vision is to build a solution that will greatly improve transparency and oversight so leaders can ensure that TTA is responsive to grantee needs, meets expectations for continuous quality improvement, and produces strong child, family, and program outcomes. This product will serve as the single source of truth for TTA activity, enabling Central Office and Regional leaders to draw from it the evidence they need to demonstrate the impact of TTA activities nationwide. 
 
