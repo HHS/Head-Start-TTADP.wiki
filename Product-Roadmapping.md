@@ -4,6 +4,7 @@ This roadmap adheres to the vision articulated on the [Project Impact on OHS](ht
 # MVP Version 1.0
 ## Product Vision and North Star Metric
 |Product Vision |
+| :--- |
 |The product vision is to build a solution that will greatly improve transparency and oversight so leaders can ensure that TTA is responsive to grantee needs, meets expectations for continuous quality improvement, and produces strong child, family, and program outcomes.|
 |North Start Metric |
 | |
