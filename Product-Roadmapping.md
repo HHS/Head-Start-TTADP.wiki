@@ -1,14 +1,14 @@
 # From the Product Vision to the Product Roadmap
 This roadmap adheres to the vision articulated on the [Project Impact on OHS](https://github.com/HHS/Head-Start-TTADP/wiki/Project-Impact-on-OHS) page. The purpose of the roadmap is to define at a high level the product increments that will bring that vision to life. The roadmap tells stakeholders what the intended outcomes of each increment are and how we will prove that those outcomes have been met. The roadmap also tells the team where to focus their efforts with respect to user research, design, and development.  
 
-# MVP Version 1.0
-## Product Vision and North Star Metric
+# Product Vision and North Star Metric
 |Product Vision |
 | :--- |
 |The product vision is to build a solution that will greatly improve transparency and oversight so leaders can ensure that TTA is responsive to grantee needs, meets expectations for continuous quality improvement, and produces strong child, family, and program outcomes.|
 |North Star Metric |
-| TBD |
+| Our North Star is TTA responsiveness to grantee needs. We want the TTA Smart Hub to contribute to this responsiveness. The precise metric we will use to track it is TBD. Note that we anticipate this North Star will guide our work well beyond the MVP. |
 
+# MVP Version 1.0
 ## MVP Outcomes and Metrics
 
 | MVP Outcome | MVP Metric | Dimension | Comments | Status |
