@@ -1,4 +1,4 @@
-# The Problem We Are Solving
+# The Problem We Are Solving (Business Need)
 
 The 2020 federal Head Start appropriation was $10.6 billion. At least 2.5% of the annual appropriation is reserved for
 Training and Technical Assistance (TTA). TTA services are available to grantees who have encountered difficulties implementing the programs for which they received the grants. There are some 1600 grantees spread across 20,000 centers around the country. OHS regional leadership approves a TTA activity and then specialists deliver the services. Specialists are generally external vendors: OHS hires specialists for 5-year contracts and makes them available to grantees; grantees may also hire a vendor of their own choosing.
@@ -15,7 +15,7 @@ In addition, or perhaps as a direct result of this siloed structure, TTA activit
 _This lack of control and standardization weakens the ability of OHS to ensure continued federal support by reporting accurately on the program's successes and its continued efforts at improvement._ 
 
 
-# The Proposed Solution and Product Vision
+# The Proposed Solution and Product Vision (Business Impact)
 
 The TTA Smart Hub will be a new, secure, web-based system for capturing and reporting TTA data. The solution will provide real-time, accessible information on TTA needs, activities and progress indicators. It will aggregate the critical data that informs TTA activities. It will leverage existing systems' capabilities so that it is not itself another silo. It will be designed with regular and ongoing stakeholder input to ensure that what we build has value to the users and stakeholders. 
 
