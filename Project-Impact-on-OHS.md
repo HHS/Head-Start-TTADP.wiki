@@ -1,22 +1,22 @@
 # The Problem We Are Solving (Business Need)
 
 The 2020 federal Head Start appropriation was $10.6 billion. At least 2.5% of the annual appropriation is reserved for
-Training and Technical Assistance (TTA). TTA services are available to grantees who have encountered difficulties implementing the programs for which they received the grants. There are some 1600 grantees spread across 20,000 centers around the country. OHS regional leadership approves a TTA activity and then specialists deliver the services. Specialists are generally external vendors: OHS hires specialists for 5-year contracts and makes them available to grantees; grantees may also hire a vendor of their own choosing.
+Training and Technical Assistance (TTA). TTA services are available to grantees to support Head Start program excellence and positive outcomes for children and families. There are some 1600 grantees spread across 20,000 centers around the country. OHS regional leadership approves a TTA activity and then specialists deliver the services. Specialists are generally external vendors: OHS hires specialists for 5-year contracts and makes them available to grantees; grantees may also hire a non-OHS vendor of their own choosing.
 
 TTA activities are planned and delivered at the federal, regional and local grantee levels. The data captured at each of these levels is siloed. There is no centralized data system organizing the records they create. Various streams of TTA data are housed in:
 
 * the Head Start Enterprise System, which is not designed for robust TTA functions;
-* a very limited legacy system that does not meet government IT security standards;
-* stand-alone systems managed by regional contractors;
+* in spreadsheets pulled from a retired and limited legacy system;
+* stand-alone systems managed by regional contractors and national cooperative agreements;
 * non-standardized documents held by individuals at various levels of the system.
 
-In addition, or perhaps as a direct result of this siloed structure, TTA activity reporting suffers from a combination of disconnected systems, reliance on narrative and anecdotal information, and inconsistent terminology. TTA leaders in the Central Office and in the 12 Regions don’t have a clear or complete view of this TTA activity.  Nor do TTA contractors and grantees have any reliable way to share information about myriad TTA needs, services received, progress indicators, or lessons learned. 
+In addition, or perhaps as a direct result of this siloed structure, TTA activity reporting suffers from a combination of disconnected systems, reliance on narrative and anecdotal information, and inconsistent terminology. TTA leaders in the Central Office and in the 12 Regions don’t have a clear or comprehensive view of TTA activities. Nor do TTA contractors and grantees have a reliable way to analyze and share information about myriad TTA needs, services received, progress indicators, or lessons learned. 
 
 # The Proposed Solution and Product Vision (Business Impact)
 
 The TTA Smart Hub will be a new, secure, web-based system for capturing and reporting TTA data. The solution will provide real-time, accessible information on TTA needs, activities and progress indicators. It will aggregate the critical data that informs TTA activities. It will leverage existing systems' capabilities so that it is not itself another silo. It will be designed with regular and ongoing stakeholder input to ensure that what we build has value to the users and stakeholders. 
 
-The product vision is to build a solution that will greatly improve transparency and oversight so leaders can ensure that TTA is responsive to grantee needs, meets expectations for continuous quality improvement, and produces strong child, family, and program outcomes. This product will serve as the single source of truth for TTA activity, enabling Central Office and Regional leaders to draw from it the evidence they need to demonstrate the impact of TTA activities nationwide. 
+The product vision is to build a solution that will greatly improve transparency and oversight so leaders can ensure that TTA is responsive to grantee needs, meets expectations for continuous quality improvement, and supports strong child, family, and grantee outcomes. This product will serve as the single source of truth for TTA activity, enabling Central Office and Regional leaders to draw from it the evidence they need to support the impact of TTA activities nationwide. 
 
 # Assumptions
 
