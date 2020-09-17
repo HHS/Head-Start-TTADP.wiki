@@ -32,4 +32,4 @@ The product vision is to build a solution that will greatly improve transparency
 
 # Constraints
 
-The MVP of the TTADP must be functional by Fall 2020, when new TTA regional contracts and cooperative agreements are launched. Meeting this milestone will ensure that new TTA stakeholders engage in an approved OHS system, rather than devise their own workarounds.
+The MVP of the TTA Smart Hub must be functional by Fall 2020, when new TTA regional contracts and cooperative agreements are launched. Meeting this milestone will ensure that new TTA stakeholders engage in an approved OHS system, rather than devise their own workarounds.
