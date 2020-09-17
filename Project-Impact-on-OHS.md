@@ -12,9 +12,6 @@ TTA activities are planned and delivered at the federal, regional and local gran
 
 In addition, or perhaps as a direct result of this siloed structure, TTA activity reporting suffers from a combination of disconnected systems, reliance on narrative and anecdotal information, and inconsistent terminology. TTA leaders in the Central Office and in the 12 Regions don’t have a clear or complete view of this TTA activity.  Nor do TTA contractors and grantees have any reliable way to share information about myriad TTA needs, services received, progress indicators, or lessons learned. 
 
-_This lack of control and standardization weakens the ability of OHS to ensure continued federal support by reporting accurately on the program's successes and its continued efforts at improvement._ 
-
-
 # The Proposed Solution and Product Vision (Business Impact)
 
 The TTA Smart Hub will be a new, secure, web-based system for capturing and reporting TTA data. The solution will provide real-time, accessible information on TTA needs, activities and progress indicators. It will aggregate the critical data that informs TTA activities. It will leverage existing systems' capabilities so that it is not itself another silo. It will be designed with regular and ongoing stakeholder input to ensure that what we build has value to the users and stakeholders. 
