@@ -1,0 +1,3 @@
+The Designation Renewal System is a process for determining whether a grantee can have a grant renewed each year for 5 years without having to recompete for the grant. 
+
+DRS status is indicated in the Grantee TTA Plan, which is currently maintained as a SmartSheet: https://app.smartsheetgov.com/b/form/6ffe13b44db5492ab36a97e76a098941. See [this page on the ECKLC website](https://eclkc.ohs.acf.hhs.gov/designation-renewal-system).
