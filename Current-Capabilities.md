@@ -1,0 +1,1 @@
+As the TTA Smart Hub gets built, we will document its capabilities here. This will be a living document representing current capabilities; we'll update it from one sprint to the next, as we make changes to the product.
