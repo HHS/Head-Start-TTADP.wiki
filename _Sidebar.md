@@ -2,11 +2,13 @@
 
 [Project Charter](https://github.com/HHS/Head-Start-TTADP/wiki/Project-Impact-on-OHS)
 
+[Research Plan and Log of Activities](https://github.com/HHS/Head-Start-TTADP/wiki/Research-Plan-and-Log-of-Activities)
+
+[Product Roadmap](https://github.com/HHS/Head-Start-TTADP/wiki/Product-Roadmapping)
+
 [The User Base](https://github.com/HHS/Head-Start-TTADP/wiki/The-User-Base)
 
 [Current Capabilities](https://github.com/HHS/Head-Start-TTADP/wiki/Current-Capabilities)
-
-[Product Roadmap](https://github.com/HHS/Head-Start-TTADP/wiki/Product-Roadmapping)
 
 [Authority to Operate (ATO) Requirements](https://github.com/HHS/Head-Start-TTADP/wiki/Stagegate-Artifacts)
 
