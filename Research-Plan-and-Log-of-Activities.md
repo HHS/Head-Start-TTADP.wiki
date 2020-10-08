@@ -2,7 +2,7 @@
 The product design and development efforts of the TTA Smart Hub team (a partnership of OHS, 18F and Ad Hoc) will adhere to Human-Centered Design (HCD) practices and agile user research methodologies. The common thread between both frameworks is a strong focus on the needs of our users, whose feedback is gathered and incorporated at consistent intervals throughout the product lifecycle. HCD methods provide a repeatable process for gathering feedback from stakeholders and converting that feedback into designs, requirements, and ultimately, application enhancements that address verified needs. 
 
 ## Usability Research
-Usability research names the research we will do with the end users of the TTA Smart Hub (see ["The User Base"](https://github.com/HHS/Head-Start-TTADP/wiki/The-User-Base)) to validate that our product works well for them and adds contributes positively to their efforts to ensure the success of Head Start grantees. Our usability research will take a two-pronged approach:
+Usability research names the research we will do with the end users of the TTA Smart Hub (see ["The User Base"](https://github.com/HHS/Head-Start-TTADP/wiki/The-User-Base)) to validate that our product works well for them and contributes positively to their efforts to ensure the success of Head Start grantees. Our usability research will take a two-pronged approach:
 * Evaluative: we will conduct usability testing of the latest capabilities added to the product to ensure they meet user needs.
 * Generative: we will conduct usability sessions using designs that have not yet been added to the product to gather directional feedback that will help us build out the product roadmap well into the future.
 
