@@ -22,6 +22,7 @@ To ensure we have access to a representative sampling of users, we are building 
 
 The output of usability sessions will be recommended changes to the product that the team will then turn into user stories and designs that can be implemented by the development team. Once implemented, the new product features may (dependent on the risk evaluation described above) be put through the hopper of usability research again, either in the immediate wake of its release or at a later time, when changed circumstances or knowledge warrant retesting.
 
-## Product Roadmapping and Goal Setting
+## Outcomes Research
+The Design Partners Team...
 
 
