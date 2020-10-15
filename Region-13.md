@@ -1,0 +1,2 @@
+There are 12 Head Start regions in total. Region 13 is the designation Head Start gives to grantees that are in trouble. 
+Region 13 grantees are "interim grantees" while funding for the service area covered by that grantee is out for competition.  A grantee is technically in "Region 13" during the competition process.  The grantee is referred to as a "CDI Grantee" (which is synonymous with Region 13)
