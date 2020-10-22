@@ -8,16 +8,15 @@ A list of the stagegate artifacts required for each TRB or Agile TRB
 * SF115 - Records Management
 * Security Forms
   * IT Determination Form (maybe not needed anymore. Tijan and Akosua following up)
-  * Security Categorization (Akosua sending to me)
+  * Security Categorization
   * System Registration (Part 1)
   * Draft Privacy Threshold/Impact Assessment
-* Designation Memos (Akosua sending to me on Monday)
+* Designation Memos
 
 
 # RAR/PDR/TRR/IRR Agile TRB
 
 * System Requirements Document
-* Requirements Traceability Matrix
 * Risk Register
 * System Design Document
 * Section 508 PAT
