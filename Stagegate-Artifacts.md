@@ -35,7 +35,6 @@ A list of the stagegate artifacts required for each TRB or Agile TRB
 # RAR/CDR/TRR/IRR TRB
 
 * System Requirements Document
-* Requirements Traceability Matrix
 * Risk Register
 * "Final" System Design Document
 * System Registration (Part 2)
