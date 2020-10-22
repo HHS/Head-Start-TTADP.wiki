@@ -37,6 +37,11 @@ Our basic rules for deciding MVP scope:
 |Activity Reports | <ul><li>Ability to create, save, and update activity reports</li><li>Ability to create a report for a non-grantee activity</li><li>topic standardization (i.e. alignment of topics with ECKLC website)</li><li>data filtering based on user role and/or region (e.g. topics, grantees/grant IDs)</li><li>specificity of what's reported (e.g. ability to indicate multiple activities, each with its own specific topic + objective + goal + activity type + etc.)</li><li>ability to set activity report status (ready for review, needs changes, complete/approved)</li><li>a view of reports that are ready for managers to review</li><li>view of activity reports that have received edit requests from managers</li><li>default display of goals entered in the goal-setting SmartSheet for this associated activity</li></ul> | Yes (though not with all these great capabilities) |  |[8](https://github.com/HHS/Head-Start-TTADP/issues/8) |
 | Import Data from SmartSheet version of Activity Reports | The Activity Report SmartSheet that went live in the first week of September will gather valuable data tied to the latest group of TTA specialists whose contracts commenced on Sept 1, 2020; so we will preserve this data by getting it into our database. | Yes | Implementation notes: work to standardize topics and goals in the MVP will mean the topic and goal data in SmartSheets may not fit with the new terms. We will store this data in a way that makes it recognizable on the backend as legacy data while working to make its difference from newer data invisible to our users in the UI. | [37](https://github.com/HHS/Head-Start-TTADP/issues/37)|
 
+# Version 1.1
 
+| Epic | Capabilities | In SmartSheet | Comments | GitHub ID |
+| :--- | :--- | :--- | :--- | :--- |
+| Data Visualization | Dashboard/Home Page widgets of use to Program Specialist and Specialists | No | |  |
+| | | |  |
 
 
