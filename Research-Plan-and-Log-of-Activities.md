@@ -25,4 +25,6 @@ The output of usability sessions will be recommended changes to the product that
 ## Outcomes Research
 The Design Partners Team...
 
+## Log of Research Activities
+
 
