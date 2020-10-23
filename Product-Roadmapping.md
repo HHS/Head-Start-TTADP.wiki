@@ -6,9 +6,9 @@ This roadmap adheres to the vision articulated on the [Project Impact on OHS](ht
 | :--- |
 |The product vision is to build a solution that will greatly improve transparency and oversight so leaders can ensure that TTA is responsive to grantee needs, meets expectations for continuous quality improvement, and produces strong child, family, and program outcomes.|
 |North Star |
-| Our proposed North Star is the TTA Smart Hub as the source of truth for all things TTA: The TTA Smart Hub will make TTA activities highly visible and knowable to all TTA team members and leadership so that the information can be used to make decisions that positively impact TTA responsiveness to grantee needs and enabble them to continuously improve the program. |
+| Our proposed North Star is the TTA Smart Hub as the source of truth for all things TTA: The TTA Smart Hub will make TTA activities highly visible and knowable to all TTA team members and leadership so that the information can be used to make decisions that positively impact TTA responsiveness to grantee needs and enable them to continuously improve the program. |
 |North Star Metric |
-|Trendable data visible in the Smart Hub.  |
+|Over time, the count of trends in TTA activities that are visualized in the Smart Hub will increase and the meaningful implementation of that information will also increase. Initially (in the MVP) will simply start tracking the number of ways we visualize data to enable meaningful decision making based on it. Thereafter, we will look for ways to capture how the data was used.   |
 
 # MVP Version 1.0
 ## MVP Outcomes and Metrics
