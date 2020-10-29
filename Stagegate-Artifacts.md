@@ -27,8 +27,8 @@ A list of the stagegate artifacts required for each TRB or Agile TRB
   * Business Impact Analysis
   * Service Level Agreements/Contracts
 * Test Plan/Report
-* Training Plan
-* Training Manual
+* Training Plan (see https://github.com/HHS/Head-Start-TTADP/wiki/Training-Plan-and-Materials)
+* Training Manual (see https://github.com/HHS/Head-Start-TTADP/wiki/Training-Plan-and-Materials)
 * Implementation Plan
 
 
