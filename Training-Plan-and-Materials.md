@@ -37,10 +37,17 @@ Attendees of the live or recorded sessions will be invited to submit a course ev
 Users will also have the User Guide, which will provide contacts for reporting issues with the training materials.
 
 # Ongoing Training Post ATO
-
+## Post Go-Live Trainings
 As new features are added to the TTA Hub, new training sessions will be scheduled and the User Guide will be updated.
 
-# Training Materials
+# Training History and Materials
+## Training History
+| Date of Training | Subject of Training | User Groups Targeted | TTA Smart Hub Release Version |
+| --- | --- | --- | --- |
+| TBD | Creating and completing Activity Reports | Regional Specialists | 1.0 |
+| TBD | Approving Activity Reports | TTA Managers | 1.0 |
+
+## Training Materials
 Links to recordings.
 Link to User Guide.
 
