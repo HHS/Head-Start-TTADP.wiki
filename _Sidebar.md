@@ -12,6 +12,8 @@
 
 [Authority to Operate (ATO) Requirements](https://github.com/HHS/Head-Start-TTADP/wiki/Stagegate-Artifacts)
 
+[Training Plan and Guide](https://github.com/HHS/Head-Start-TTADP/wiki/Training-Plan-and-Materials)
+
 [Glossary of Head Start Terms](https://github.com/HHS/Head-Start-TTADP/wiki/Glossary-of-Head-Start-Terms)
 
 [Glossary of Agile Terms](https://github.com/HHS/Head-Start-TTADP/wiki/Glossary-of-Agile-Terms)
