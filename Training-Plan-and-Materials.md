@@ -1,5 +1,5 @@
 # ATO Plan for Training on the TTA Smart Hub
-This section summarizes key points made in the [formal training plan submitted for OCIO review](https://docs.google.com/document/d/10lhmFHtxZbxsd0cS77KYbytEhvAHZCL1/edit#heading=h.jfreal66ndqf).
+This section summarizes key points made in the [formal training plan submitted for OCIO review](https://docs.google.com/document/d/10lhmFHtxZbxsd0cS77KYbytEhvAHZCL1/edit#heading=h.jfreal66ndqf). See [Ongoing Training Post ATO](#Ongoing-Training-Post-ATO) for the record of trainings and training materials available.
 
 ## Needs and Skills Analysis 
 The primary users to be trained on the MVP of the TTA Hub are: 
