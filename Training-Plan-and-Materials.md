@@ -1,4 +1,4 @@
-# Pre ATO Plan for Training on the TTA Smart Hub
+# ATO Plan for Training on the TTA Smart Hub
 This section summarizes key points made in the [formal training plan submitted for OCIO review](https://docs.google.com/document/d/10lhmFHtxZbxsd0cS77KYbytEhvAHZCL1/edit#heading=h.jfreal66ndqf).
 
 ## Needs and Skills Analysis 
@@ -32,6 +32,9 @@ Our trainings will be conducted virtually, with two live sessions, one for each 
 - The trainings will inform users about where to report issues or need for further help after the training. 
 - The training will provide users with electronic copies of the training guide.
 
+## Quality Assurance for Training
+Attendees of the live or recorded sessions will be invited to submit a course evaluation form. Responses will be used to revise subsequent trainings. 
+Users will also have the User Guide, which will provide contacts for reporting issues with the training materials.
 
 # Ongoing Training Post ATO
 
