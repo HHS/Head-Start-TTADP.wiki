@@ -27,4 +27,16 @@ The Design Partners Team...
 
 ## Log of Research Activities
 
+**Regional Research Roadshows**
+September 16-30, 2020
+12 60-min webinars
+Goals: 
+Virtual handshake with each Region
+Learn nuances of each Region 
+Describe current trends and gaps in TTA Reporting
+Outcomes: 
+Research Initiatives Mural Board
+User Story Generation Mural Board
+List of participants for upcoming user research
+
 
