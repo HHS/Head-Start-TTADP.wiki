@@ -20,3 +20,9 @@
 ***
 # R
 [Region 13](https://github.com/HHS/Head-Start-TTADP/wiki/Region-13)
+
+***
+# T
+TTA: Training and Technical Assistance
+
+TTAC: Training and Technical Assistance Coordinator
