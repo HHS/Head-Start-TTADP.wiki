@@ -19,7 +19,8 @@ The product vision is to build a solution that will greatly improve transparency
 
 # System Description
 
-TKTK
+TKTK - technical overview of system
+
 
 # Assumptions
 
