@@ -11,15 +11,12 @@ TTA activities are planned and delivered at the federal, regional and local gran
 
 In addition, or perhaps as a direct result of this siloed structure, TTA activity reporting suffers from a combination of disconnected systems, reliance on narrative and anecdotal information, and inconsistent terminology. TTA leaders in the Central Office and in the 12 Regions don’t have a clear or comprehensive view of TTA activities. Nor do TTA contractors and grantees have a reliable way to analyze and share information about myriad TTA needs, services received, progress indicators, or lessons learned. 
 
+
 # The Proposed Solution and Product Vision (Business Impact)
 
 The TTA Smart Hub will be a new, secure, web-based system for capturing and reporting TTA data. The solution will provide real-time, accessible information on TTA needs, activities and progress indicators. It will aggregate the critical data that informs TTA activities. It will leverage existing systems' capabilities so that it is not itself another silo. It will be designed with regular and ongoing stakeholder input to ensure that what we build has value to the users and stakeholders. 
 
 The product vision is to build a solution that will greatly improve transparency and oversight so leaders can ensure that TTA is responsive to grantee needs, meets expectations for continuous quality improvement, and supports strong child, family, and grantee outcomes. This product will serve as the single source of truth for TTA activity, enabling Central Office and Regional leaders to draw from it the evidence they need to support the impact of TTA activities nationwide. 
-
-# System Description
-
-TKTK - technical overview of system
 
 
 # Assumptions
@@ -30,6 +27,7 @@ TKTK - technical overview of system
 * User research with real end users results in both better usability (when testing features already built) and is a powerful source of new user stories that reflect real user needs to be added to the product backlog.
 * Close collaboration with the ISSO and wider IPT through participation in sprint ceremonies will ensure that security controls are accurately and completely implemented from the beginning alongside our user-facing features.
 * An empowered Government Product Owner can select the highest value work to be completed by the team at the beginning of each Sprint, to ensure we're always working on the most important things.
+
 
 # Constraints
 
