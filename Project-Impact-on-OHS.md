@@ -1,7 +1,6 @@
 # The Problem We Are Solving (Business Need)
 
-The 2020 federal Head Start appropriation was $10.6 billion. At least 2.5% of the annual appropriation is reserved for
-Training and Technical Assistance (TTA). TTA services are available to grantees to support Head Start program excellence and positive outcomes for children and families. There are some 1600 grantees spread across 20,000 centers around the country. OHS regional leadership approves a TTA activity and then specialists deliver the services. Specialists are generally external vendors: OHS hires specialists for 5-year contracts and makes them available to grantees; grantees may also hire a non-OHS vendor of their own choosing.
+Head Start Training and Technical Assistance (TTA) services are available to grantees to support Head Start program excellence and positive outcomes for children and families. There are some 1600 grantees spread across 20,000 centers around the country. At the regional level, OHS leadership approves a TTA request and assigns OHS-contracted TTA specialists to deliver the services. Specialists are external vendors hired under 5-year contracts; grantees also receive OHS funds to hire a non-OHS vendor of their own choosing.
 
 TTA activities are planned and delivered at the federal, regional and local grantee levels. The data captured at each of these levels is siloed. There is no centralized data system organizing the records they create. Various streams of TTA data are housed in:
 
