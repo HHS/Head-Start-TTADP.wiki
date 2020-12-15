@@ -18,6 +18,10 @@ The TTA Smart Hub will be a new, secure, web-based system for capturing and repo
 
 The product vision is to build a solution that will greatly improve transparency and oversight so leaders can ensure that TTA is responsive to grantee needs, meets expectations for continuous quality improvement, and supports strong child, family, and grantee outcomes. This product will serve as the single source of truth for TTA activity, enabling Central Office and Regional leaders to draw from it the evidence they need to support the impact of TTA activities nationwide. 
 
+# System Description
+
+TKTK
+
 # Assumptions
 
 * The research we have done to date will inform the MVP and allow the vendor to meet the constraints mentioned below.
