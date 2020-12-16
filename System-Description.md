@@ -26,3 +26,9 @@ File data is stored in Amazon S3, provided by a [managed cloud.gov service](http
 New Relic is a FedRAMP approved Software as a Service platform we use to provide error and application performance monitoring. New Relic does not initiate connections into our infrastructure, instead relying on data pushed from inside the application to New Relic.
 
 The Continuous Integration/Continuous Deployment (CI/CD) pipeline controls how new software is tested and deployed to the environment. The entire process is automated to reduce errors, but gated by manual approvals via GitHub Pull Requests and Protected Branches. These controls ensure that only approved software is deployed.
+
+# Physical System
+
+TTA Smart Hub leverages [cloud.gov](https://cloud.gov/) for hosting needs. Cloud.gov is a Platform-as-a-Service, running in the us-gov-west-1 region of [Amazon AWS GovCloud](https://aws.amazon.com/govcloud-us/)
+
+The Users are located across the United States, representing each of the 10 geographic and 2 national regions of OHS.
