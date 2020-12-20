@@ -43,7 +43,7 @@ Our basic rules for deciding MVP scope:
 
 | Epic | Capabilities | In SmartSheet | Comments | GitHub ID |
 | :--- | :--- | :--- | :--- | :--- |
-| Data Visualization | Dashboard/Home Page widgets of use to Program Specialist and Specialists | No | |  |
-| | | | [78](https://github.com/HHS/Head-Start-TTADP/issues/78) |
+|  |  | | |  |
+
 
 
