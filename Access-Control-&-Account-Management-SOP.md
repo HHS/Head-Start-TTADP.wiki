@@ -10,12 +10,12 @@ Account manager selection and approval
 Account request, approval, and creation
 ---------------------------------------
 
-![account creation workflow diagram](http://www.plantuml.com/plantuml/png/dPB1Rkem44Nt_ehxTl0BZyNZLQf4rq3tetWW5evDFMCeVr-SC5AAr4stoSmvrzTUYrBHEaJtvrpeE12gy3iN3Ht5jmDoSkE4-xiNBeZvA0W9bq3OR5-tAnSEM8o_UfBn4wZhSatwRmdjEM5nOrawO084GM4V2dVA7fgns_tVx5zm3TgtJHQ1vXEdbGECtRPYxaxidw667QeeX9C73nGY2dzK5fq9yfaBQIuDZveQpf8s5I2QpmxWA3m_a-tVruSW4d8I2EkFGUZMIceTKVAu1BwYS9UBbxOGoZSGnPYlavwJVzYnI7b2MWuB2luCec9kcpEvZRMwg6eUQBp5U4DNc9HzCvcZvJPnEFo-ofuk_5pEoXdsKUliM3EBeItt5FCE6Lz3IDCBCyQQawz3_080)
+![account creation workflow diagram](http://www.plantuml.com/plantuml/png/dP91JyCm38Nl_HNcjlq5Tc0W8OtpDkvMwgtMqcJ4piR-FKcAKPd4XLkL-dtlvSLhKKoQHzyzd1CUHuGiz4v9sQ5_Eq0CNPle7lT22Nmy2d202oDijg_RLSS7MBHV0qex0dGkvg1FIz210Ynk9CiEO0AmGAAU4pcb7ZJ2RlUysR_0bNMeIX8ffoSAgo8nTbNvw4xKtqCDEsPH40fzeNza4fsXuvaIQamL33bKa6LSDOHeF9SFyaBpsvY-o4SMuHW4XFJF27YhzTHsiEIuC5qXaOkfbohWz0k4tiVhP5zIVxl38iG9QJaiAD0dYygFjysPkOrn8MUD8xRtypTmYL2fhqxcKNERCH_-K-A05xglfJWOS2fqTg4vtz2Mk0KiaBO17AQjCiQw4FFelm00)
 
 1. User account must first be created in Head Start Enterprise System (HSES)
 1. User logs into TTA Smart Hub via HSES to automatically submit a request for TTA Smart Hub access
 1. A User Profile with no access permissions is automatically created the first time a user logs in via HSES. The user will not be able to view anything until permissions are assigned to their User Profile.
-1. TTA Smart Hub Account Managers will review accounts with no access permissions, compare these users to Regional Staffing Rosters, and assign TTA Smart Hub role-based access permissions as appropriate to their jobs as defined in the Staffing Rosters.
+1. Users will submit a Smartsheet form to request access permissions being added to their account. TTA Smart Hub Account Managers will review these requests, compare these users to Regional Staffing Rosters, and assign TTA Smart Hub role-based access permissions as appropriate to their jobs as defined in the Staffing Rosters.
 
 ![permissions setting workflow diagram](http://www.plantuml.com/plantuml/png/ZP11JWCn34NtESNVCRt2T44hRa3R0qIfPuZ8s60x86wF9niaLjrOzlzVxqi-cMVrlhKqbZIVIv7EZYrpNacXz5Nfsz0jZW_IhPfLuT0_EvaVKrqmtNQp6ZAkrpDUX5rpST7d0_oD6DCFsI41yuNyFycGerBlbLUu3FV9eD88esQDJ6wuU5wMFVCgvgJ7HCq84yk3t4Bi6XpHFwO4iT3e2XxVwvBc6pSfxmCsj7IA4V_v1G00)
 
