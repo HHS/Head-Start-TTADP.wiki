@@ -1,3 +1,13 @@
+Access Control Policies
+=======================
+
+Shared/Group Accounts & Credential Sharing
+------------------------------------------
+
+Shared accounts and credential sharing are **strictly** prohibited.
+
+---
+
 Account Management Processes
 ============================
 
