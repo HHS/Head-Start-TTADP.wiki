@@ -9,7 +9,7 @@ Audit logs shall be manually reviewed on a weekly basis using the audit log revi
 
 Infrastructure events shall be manually reviewed on a weekly basis using the [events log](https://dashboard.fr.cloud.gov/cloud-foundry/2oBn9LBurIXUNpfmtZCQTCHnxUM/organizations/dac254d7-65a3-497f-823d-99c3ed4fe739/spaces/84201e95-81cf-447c-8040-1aacdb11bbfe/events)
 
-### Other review
+### Other reviews
 
 On a weekly basis, run `terraform plan` and verify that there is no drift in the terraform configuration.
 
