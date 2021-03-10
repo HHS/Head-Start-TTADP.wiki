@@ -12,9 +12,7 @@
 
 
 ***
-# P
-[Planned Language Approach](https://github.com/HHS/Head-Start-TTADP/wiki/Planned-Language-Approach)
-
+#P
 [Program Information Report (PIR)](https://github.com/HHS/Head-Start-TTADP/wiki/Program-Information-Report-(PIR))
 
 ***
