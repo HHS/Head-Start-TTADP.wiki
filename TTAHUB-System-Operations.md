@@ -6,6 +6,15 @@ System Overview
 * The File Scanning API is a [ClamAV docker container & go API](https://github.com/HHS/Head-Start-clamav-api-cg-app)
 * Application code is deployed via the last step of our [CI/CD pipeline](https://github.com/HHS/Head-Start-TTADP#cicd-with-circleci)
 
+Production Deployments
+----------------------
+
+Deploying the application to the production environment requires the approval of both the Product Owner and Government Technical Monitor. To achieve this.
+
+1. The first approval is given by one of the PO or GTM opening a Pull Request to merge the current `main` branch into the `production` branch and request a review from the other person.
+1. The second approval is given through the PR review mechanism.
+1. The PR can then be merged at the time that the deploy is to be done.
+
 Access Management
 -----------------
 
