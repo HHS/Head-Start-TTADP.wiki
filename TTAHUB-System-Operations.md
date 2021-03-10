@@ -12,25 +12,24 @@ Access Management
 [Access Control & Account Management SOP](https://github.com/HHS/Head-Start-TTADP/wiki/Access-Control-&-Account-Management-SOP)
 
 
-link to smartsheet help sheet
-
 Configuration Management
 ------------------------
 
 Information on setting environment variables is found in the [Continuous Deployment section of the README](https://github.com/HHS/Head-Start-TTADP#continuous-deployment-cd)
 
+Formal [Configuration Management Plan](https://acf-headstart.box.com/s/wf75svjorr3rdto6s3f6ss0vlygyh288)
+
 
 Incident Response & Contingency Plan
 ------------------------------------
 
-* [Incident Response plan]()
-* [Contingency Plan]()
+* [Incident Response plan](https://acf-headstart.box.com/s/euaionkaexpoczkdkrb3eubm3ck2ct3k)
+* [Contingency Plan](https://acf-headstart.box.com/s/khpqiah0jclc9zlsp1i029tufjuaanol)
 
 ### TLDR;
 
 1. If any issues are suspected, contact the Product Owner and Government Technical Monitor
-1. They will 
-links to relevant docs, with TLDR version here
+1. They will activate the appropriate plan in consultation with the Vendor Technical Lead
 
 Helpful Links
 -------------
