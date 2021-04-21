@@ -1,3 +1,17 @@
+Security Scan Reviews
+---------------------
+
+On at least a weekly basis, check the production [CircleCI](https://app.circleci.com/pipelines/github/HHS/Head-Start-TTADP?branch=production) daily scan job to view the OWASP report.
+
+Click:
+
+1. daily_scan / dynamic_security_scan
+1. Artifacts
+1. reports/owasp_report.html
+
+Baseline of all known and accepted findings: https://2163-277889613-gh.circle-artifacts.com/0/reports/owasp_report.html
+
+
 Audit Log Reviews
 -----------------
 
