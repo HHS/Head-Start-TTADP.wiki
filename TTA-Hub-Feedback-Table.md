@@ -10,7 +10,7 @@ Please use the table below to capture any feedback collected for the TTA Smart H
 * Question/Confusion
 
 **Feedback**
-* Please describe in detail the feedback submitted. When possible, provide who submitted the feedback
+* Please describe in detail the feedback submitted. When possible, provide the role of the person who submitted the feedback.
 
 **OHS Notes**
 * Any notes from OHS/Central office
