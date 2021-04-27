@@ -19,7 +19,7 @@ Please use the table below to capture any feedback collected for the TTA Smart H
 
 Feedback Type | Feedback | OHS Notes | Date | Submitted by
 --------------|----------|---------- | ---- | ------------
-Feedback Type | Feedback | OHS Notes | Date | Name
+User Need     | Legacy reports don't appear in .csv download | Will there be later issue?  | 4.27.21 | Patrice
 Feedback Type | Feedback | OHS Notes | Date | Name
 Feedback Type | Feedback | OHS Notes | Date | Name
 Feedback Type | Feedback | OHS Notes | Date | Name
