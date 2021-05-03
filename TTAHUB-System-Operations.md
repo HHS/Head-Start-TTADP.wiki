@@ -56,4 +56,4 @@ Points of Contact
 | Product Owner / Backup | Damon Manning | damon.manning@acf.hhs.gov | |
 | Government Technical Monitor | Ryan Ahearn | ryan.ahearn@gsa.gov | 202-615-6394 |
 | Vendor Technical Lead | Krys Wisnaskas | krystyna@adhocteam.us | |
-| Vendor Product Manager | Alexis James | alexis@adhocteam.us | |
+| Vendor Product Manager | Angela Waner | angela.waner@adhocteam.us | |
