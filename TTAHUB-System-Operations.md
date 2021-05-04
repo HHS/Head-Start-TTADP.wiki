@@ -34,10 +34,11 @@ Production Data Access
 
 If access to the production data set is required, `pg_dump` can be used via `cf-connect-service`. This only works if ssh access is enabled, which is not the case for the production space. In order to get a production db copy, follow these steps:
 
-1) Create a screensharing video call between at least the Product Owner, GTM, and Vendor Tech Lead.
-2) While sharing screen, enable space ssh access `cf allow-space-ssh ttahub-prod`
-3) Follow [cloud.gov db backup steps](https://cloud.gov/docs/management/database-backup-restore/)
-4) Disable space ssh access `cf disallow-space-ssh ttahub-prod`
+1. Create a screensharing video call between at least the Product Owner, GTM, and Vendor Tech Lead.
+1. While sharing screen and working on Government Furnished Equipment, enable space ssh access `cf allow-space-ssh ttahub-prod`
+1. Follow [cloud.gov db backup steps](https://cloud.gov/docs/management/database-backup-restore/)
+1. Disable space ssh access `cf disallow-space-ssh ttahub-prod`
+1. Immediately wipe the production db from local storage when the investigation is done
 
 
 Incident Response & Contingency Plan
