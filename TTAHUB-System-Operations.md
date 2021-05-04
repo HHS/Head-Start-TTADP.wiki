@@ -41,6 +41,23 @@ If access to the production data set is required, `pg_dump` can be used via `cf-
 1. Immediately wipe the production db from local storage when the investigation is done
 
 
+SSH Access
+----------
+
+SSH access is allowed in non-production spaces, and can be enabled using the steps above for production in case of emergency.
+
+### SSH
+
+`cf ssh APP_NAME`
+
+### SCP
+
+1. Get a one-time code to use as the password: `cf ssh-code`
+1. Get the app's GUID: `cf curl /v3/apps/$(cf app APP_NAME --guid)/processes | jq --raw-output '.resources | .[] | select(.type == "web").guid'`
+1. `scp -P 2222 -o User=cf:<<GUID FROM STEP 2>>/0 ssh.fr.cloud.gov:<<PATH TO FILE YOU WANT TO COPY>> <<LOCAL PATH>>`
+1. You'll be prompted for a password, use the code you got in step 1.
+
+
 Incident Response & Contingency Plan
 ------------------------------------
 
