@@ -4,7 +4,8 @@ System Overview
 * An overview of our infrastructure can be found in the [boundary diagram](https://github.com/HHS/Head-Start-TTADP/blob/main/docs/boundary_diagram.md)
 * Persistent infrastructure is created, configured, and maintained with [terraform scripts](https://github.com/HHS/Head-Start-TTADP/tree/main/terraform)
 * The File Scanning API is a [ClamAV docker container & go API](https://github.com/HHS/Head-Start-clamav-api-cg-app)
-* Application code is deployed via the last step of our [CI/CD pipeline](https://github.com/HHS/Head-Start-TTADP#cicd-with-circleci)
+* Application code is deployed via the last step of our [CI/CD pipeline](https://github.com/HHS/Head-Start-TTADP#cicd-with-circleci).
+* [Production pipeline runs](https://app.circleci.com/pipelines/github/HHS/Head-Start-TTADP?branch=production)
 
 Production Deployments
 ----------------------
@@ -15,18 +16,14 @@ Deploying the application to the production environment requires the approval of
 1. The second approval is given through the PR review mechanism.
 1. The PR can then be merged at the time that the deploy is to be done.
 
-Access Management
------------------
+Useful Process Links
+--------------------
 
-[Access Control & Account Management SOP](https://github.com/HHS/Head-Start-TTADP/wiki/Access-Control-&-Account-Management-SOP)
-
-
-Configuration Management
-------------------------
-
-Information on setting environment variables is found in the [Continuous Deployment section of the README](https://github.com/HHS/Head-Start-TTADP#continuous-deployment-cd)
-
-Formal [Configuration Management Plan](https://acf-headstart.box.com/s/wf75svjorr3rdto6s3f6ss0vlygyh288)
+* [Security Processes and Procedures](https://github.com/HHS/Head-Start-TTADP/wiki/Security-Processes-and-Procedures)
+* [Access Control & Account Management SOP](https://github.com/HHS/Head-Start-TTADP/wiki/Access-Control-&-Account-Management-SOP)
+* Configuration Management
+  * Information on setting environment variables is found in the [Continuous Deployment section of the README](https://github.com/HHS/Head-Start-TTADP#continuous-deployment-cd)
+  * Formal [Configuration Management Plan](https://acf-headstart.box.com/s/wf75svjorr3rdto6s3f6ss0vlygyh288)
 
 
 Production Data Access
