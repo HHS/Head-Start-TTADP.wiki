@@ -9,8 +9,9 @@ Click:
 1. Artifacts
 1. reports/owasp_report.html
 
-Baseline of all known and accepted findings: https://2163-277889613-gh.circle-artifacts.com/0/reports/owasp_report.html
+Baseline of all known and accepted findings: https://2566-277889613-gh.circle-artifacts.com/0/reports/owasp_report.html
 
+Update the baseline report link each time it is checked, as they do eventually get deleted from CircleCI
 
 Audit Log Reviews
 -----------------
