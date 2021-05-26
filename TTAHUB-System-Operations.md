@@ -25,6 +25,10 @@ Useful Process Links
   * Information on setting environment variables is found in the [Continuous Deployment section of the README](https://github.com/HHS/Head-Start-TTADP#continuous-deployment-cd)
   * Formal [Configuration Management Plan](https://acf-headstart.box.com/s/wf75svjorr3rdto6s3f6ss0vlygyh288)
 
+Useful scripts
+--------------
+
+* There is a script that will dump to the audit logs counts for various models, including breakdowns by region and status for `ActivityReports` and `Grants`. See [the cli script code](https://github.com/HHS/Head-Start-TTADP/blob/main/src/tools/dataValidationCLI.js) for documentation on how to run in each environment.
 
 Production Data Access
 ----------------------
