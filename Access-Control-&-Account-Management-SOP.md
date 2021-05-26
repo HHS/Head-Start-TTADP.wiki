@@ -48,3 +48,8 @@ Account termination, triggers and process
 
 1. HSES account termination automatically cascades to TTA Smart Hub, because a user that cannot log into HSES also cannot use HSES to log into TTA Smart Hub.
 1. TTA Smart Hub Account Managers will review accounts every 180 days and revoke all permissions from accounts that have not been active in that time.
+
+Cloud.gov Access
+================
+
+Any vendor developer who has passed their security clearance can be granted "Developer" access to any space. Access to the `ttahub-prod` space should still be limited to those users who should be able to access Production under the limited circumstances laid out in the [Production Data Access policy](https://github.com/HHS/Head-Start-TTADP/wiki/TTAHUB-System-Operations#production-data-access). Instead, those developers should be granted "Auditor" access to enable them to access the Kibana logs at https://logs.fr.cloud.gov/
