@@ -16,6 +16,11 @@ Deploying the application to the production environment requires the approval of
 1. The second approval is given through the PR review mechanism.
 1. The PR can then be merged at the time that the deploy is to be done.
 
+Note: if a PR is prematurely marked as approved, the fix depends on whether the merge has occurred yet or not.
+
+* If not merged -> submit a new review with "request changes" state
+* If merged already -> have a conversation with Krys in Slack about whether to revert the merge or submit a new PR with any additional changes.
+
 Useful Process Links
 --------------------
 
