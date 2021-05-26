@@ -17,6 +17,8 @@ Account manager selection and approval
 1. TTA Smart Hub Product Owner and TTA Smart Hub Government Technical Monitor will initially fulfill the role of account managers.
 1. Account manager duties may be delegated to each Region via the TTA Coordinator and/or Regional TTA contract CORs.
 
+Note: If the system ever needs to be recreated from scratch, the first admin account to be created is controlled by [this bootstrap script](https://github.com/HHS/Head-Start-TTADP/blob/main/src/tools/bootstrapAdminCLI.js). A new PR should be opened to [update the `ADMIN_USERNAME`](https://github.com/HHS/Head-Start-TTADP/blob/main/src/tools/bootstrapAdmin.js#L7) if it is ever needed again.
+
 Account request, approval, and creation
 ---------------------------------------
 
@@ -41,13 +43,15 @@ Account disablement, triggers, and process
 ------------------------------------------
 
 1. HSES account disablement automatically cascades to TTA Smart Hub, because a user that cannot log into HSES also cannot use HSES to log into TTA Smart Hub.
-1. TTA Smart Hub Account Managers will review accounts every 60 days and disable access permission for accounts that have not been active in that time.
+1. TTA Smart Hub Account Managers will review accounts every 60 days and disable access permission by removing the `SITE_ACCESS` permission for accounts that have not been active in that time.
+1. Users who have not logged in in the past 60 days will appear in the `Show users to lock` admin filter.
 
 Account termination, triggers and process
 -----------------------------------------
 
 1. HSES account termination automatically cascades to TTA Smart Hub, because a user that cannot log into HSES also cannot use HSES to log into TTA Smart Hub.
 1. TTA Smart Hub Account Managers will review accounts every 180 days and revoke all permissions from accounts that have not been active in that time.
+1. Users who have not logged in in the past 180 days will appear in the `Show users to disable` admin filter.
 
 Cloud.gov Access
 ================
