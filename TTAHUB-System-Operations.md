@@ -36,22 +36,10 @@ Useful scripts
 
 * There is a script that will dump to the audit logs counts for various models, including breakdowns by region and status for `ActivityReports` and `Grants`. See [the cli script code](https://github.com/HHS/Head-Start-TTADP/blob/main/src/tools/dataValidationCLI.js) for documentation on how to run in each environment.
 
-Production Data Access
-----------------------
-
-If access to the production data set is required, `pg_dump` can be used via `cf-connect-service`. This only works if ssh access is enabled, which is not the case for the production space. In order to get a production db copy, follow these steps:
-
-1. Create a screensharing video call between at least the Product Owner, GTM, and Vendor Tech Lead.
-1. While sharing screen and working on Government Furnished Equipment, enable space ssh access `cf allow-space-ssh ttahub-prod`
-1. Follow [cloud.gov db backup steps](https://cloud.gov/docs/management/database-backup-restore/)
-1. Disable space ssh access `cf disallow-space-ssh ttahub-prod`
-1. Immediately wipe the production db from local storage when the investigation is done
-
-
 SSH Access
 ----------
 
-SSH access is allowed in non-production spaces, and can be enabled using the steps above for production in case of emergency.
+SSH access is allowed in non-production spaces, and can be enabled using the steps under `Production data access` for production in case of emergency. It is not allowed by default in production because SSH access allows for actions to be taken that will not be automatically tracked by various audit mechanisms, including data exfiltration.
 
 ### SSH
 
@@ -63,6 +51,19 @@ SSH access is allowed in non-production spaces, and can be enabled using the ste
 1. Get the app's GUID: `cf curl /v3/apps/$(cf app APP_NAME --guid)/processes | jq --raw-output '.resources | .[] | select(.type == "web").guid'`
 1. `scp -P 2222 -o User=cf:<<GUID FROM STEP 2>>/0 ssh.fr.cloud.gov:<<PATH TO FILE YOU WANT TO COPY>> <<LOCAL PATH>>`
 1. You'll be prompted for a password, use the code you got in step 1.
+
+
+Production Data Access
+----------------------
+
+If access to the production data set is required, `pg_dump` can be used via `cf-connect-service`. This only works if ssh access is enabled, which is not the case for the production space. In order to get a production db copy, follow these steps:
+
+1. Create a screensharing video call between at least the Product Owner, GTM, and Vendor Tech Lead. This coworking is to ensure that proper procedures are followed while working in a way that cannot be tracked via existing audit logs
+1. While sharing screen and working on Government Furnished Equipment, enable space ssh access `cf allow-space-ssh ttahub-prod`
+1. Follow [cloud.gov db backup steps](https://cloud.gov/docs/management/database-backup-restore/)
+1. Disable space ssh access `cf disallow-space-ssh ttahub-prod`
+1. Immediately wipe any production data from local storage when the investigation is done
+
 
 
 Incident Response & Contingency Plan
