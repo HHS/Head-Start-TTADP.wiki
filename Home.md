@@ -2,7 +2,7 @@ Welcome to the Head-Start-TTADP wiki!
 
 This is where we'll keep background, design, and development documentation.
 
-To better serve children and families in Head Start programs, the TTA Data Platform will help staff at all levels make data-informed decisions that continuously improve Head Start services.
+To better serve children and families in Head Start programs, the Office of Head Start TTA Hub will help staff at all levels make data-informed decisions that continuously improve Head Start services.
 
 Guidelines for this Wiki
 ========================
