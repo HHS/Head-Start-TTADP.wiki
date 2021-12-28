@@ -1,4 +1,4 @@
-# TTA Smart Hub 
+# TTA Hub 
 
 [System Operations](https://github.com/HHS/Head-Start-TTADP/wiki/TTAHUB-System-Operations)
 
