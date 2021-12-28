@@ -14,7 +14,7 @@ In addition, or perhaps as a direct result of this siloed structure, TTA activit
 
 # The Proposed Solution and Product Vision (Business Impact)
 
-The TTA Smart Hub will be a new, secure, web-based system for capturing and reporting TTA data. The solution will provide real-time, accessible information on TTA needs, activities and progress indicators. It will aggregate the critical data that informs TTA activities. It will leverage existing systems' capabilities so that it is not itself another silo. It will be designed with regular and ongoing stakeholder input to ensure that what we build has value to the users and stakeholders. 
+The TTA Hub will be a new, secure, web-based system for capturing and reporting TTA data. The solution will provide real-time, accessible information on TTA needs, activities and progress indicators. It will aggregate the critical data that informs TTA activities. It will leverage existing systems' capabilities so that it is not itself another silo. It will be designed with regular and ongoing stakeholder input to ensure that what we build has value to the users and stakeholders. 
 
 The product vision is to build a solution that will greatly improve transparency and oversight so leaders can ensure that TTA is responsive to grantee needs, meets expectations for continuous quality improvement, and supports strong child, family, and grantee outcomes. This product will serve as the single source of truth for TTA activity, enabling Central Office and Regional leaders to draw from it the evidence they need to support the impact of TTA activities nationwide. 
 
@@ -31,4 +31,4 @@ The product vision is to build a solution that will greatly improve transparency
 
 # Constraints
 
-The MVP of the TTA Smart Hub must be functional as soon as possible, as the workaround system built in Smartsheet has workflow and data shortcomings. Meeting this milestone will ensure that new TTA stakeholders engage in an approved OHS system, rather than devise their own workarounds.
+The MVP of the TTA Hub must be functional as soon as possible, as the workaround system built in Smartsheet has workflow and data shortcomings. Meeting this milestone will ensure that new TTA stakeholders engage in an approved OHS system, rather than devise their own workarounds.
