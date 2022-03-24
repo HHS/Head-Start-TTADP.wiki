@@ -1,4 +1,4 @@
-Welcome to the Head-Start-TTADP wiki!
+Welcome to the Head-Start-TTADP wiki! The product is the Office of Head Start's TTA Hub data system, which is lead by the OHS Division of Comprehensive Services and Training and Technical Assistance.  
 
 This is where we'll keep background, design, and development documentation.
 
