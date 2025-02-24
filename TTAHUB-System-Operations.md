@@ -90,6 +90,6 @@ Points of Contact
 
 | Position | Name | Email | Phone |
 | -------- | ---- | ----- | ----- |
-| Product Owner | Patrice Pascual | patrice.pascual@acf.hhs.gov | |
+| Product Owner | Dana Jones-Quartey | dana.jones-quartey@acf.hhs.gov | |
 | Vendor Technical Lead | Krys Wisnaskas | krystyna@adhocteam.us | |
 | Vendor Product Manager | Angela Waner | angela.waner@adhocteam.us | |
