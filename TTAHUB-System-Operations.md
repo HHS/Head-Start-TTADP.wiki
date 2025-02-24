@@ -92,4 +92,4 @@ Points of Contact
 | -------- | ---- | ----- | ----- |
 | Product Owner | Dana Jones-Quartey | dana.jones-quartey@acf.hhs.gov | |
 | Vendor Technical Lead | Krys Wisnaskas | krystyna@adhocteam.us | |
-| Vendor Product Manager | Angela Waner | angela.waner@adhocteam.us | |
+| Vendor Product Manager | Corinne Aherne | corinne.aherne@adhocteam.us | |
