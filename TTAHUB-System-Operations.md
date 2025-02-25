@@ -84,12 +84,3 @@ Helpful Links
 * [Main system documents folder](https://app.box.com/folder/124353004942)
 * [OCIO Governance documents folder](https://app.box.com/folder/132921132272)
 * [System help policies](https://github.com/HHS/Head-Start-TTADP/wiki/System-Help)
-
-Points of Contact
------------------
-
-| Position | Name | Email | Phone |
-| -------- | ---- | ----- | ----- |
-| Product Owner | Dana Jones-Quartey | dana.jones-quartey@acf.hhs.gov | |
-| Vendor Technical Lead | Krys Wisnaskas | krystyna@adhocteam.us | |
-| Vendor Product Manager | Corinne Aherne | corinne.aherne@adhocteam.us | |
